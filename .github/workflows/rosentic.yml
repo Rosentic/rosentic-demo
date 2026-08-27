@@ -29,7 +29,7 @@ jobs:
           done
 
       - name: Rosentic Scan
-        uses: Rosentic/rosentic-action@v1
+        uses: Rosentic/rosentic-action@v1-rc
         with:
           api-key: ${{ secrets.ROSENTIC_API_KEY }}
         env:
