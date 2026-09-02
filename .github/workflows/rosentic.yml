@@ -31,7 +31,7 @@ jobs:
       - name: Rosentic Scan (release-candidate digest)
         # C5 release proof: run the exact immutable candidate artifact, the same
         # way action.yml invokes it, before v1 moves to it.
-        uses: docker://ghcr.io/rosentic/rosentic-engine@sha256:115315b8ea4b46d8585b6620571648b848c227d82f13b1e3d48197d7705d1559
+        uses: docker://ghcr.io/rosentic/rosentic-engine@sha256:3ede2b566cac29afe43df9001b860470dd6f92b1102f41e496916ae17f928432
         env:
           SCAN_MODE: pr
           FORMAT: markdown
@@ -39,5 +39,5 @@ jobs:
           ROSENTIC_MODE: audit
           ROSENTIC_API_KEY: ${{ secrets.ROSENTIC_API_KEY }}
           ACTIVE_ONLY: 'true'
-          ROSENTIC_ENGINE_DIGEST: sha256:115315b8ea4b46d8585b6620571648b848c227d82f13b1e3d48197d7705d1559
+          ROSENTIC_ENGINE_DIGEST: sha256:3ede2b566cac29afe43df9001b860470dd6f92b1102f41e496916ae17f928432
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
